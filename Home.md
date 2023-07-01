@@ -44,4 +44,3 @@ External Links
 
 [Bank of Merseyside Official Website](https://www.bankofmerseyside.com/)
 [Bank of Merseyside on Twitter](https://twitter.com/bankofmerseyside)
-Note: This article is a fictional representation created for illustrative
